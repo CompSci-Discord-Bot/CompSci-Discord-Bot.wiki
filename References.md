@@ -1,0 +1,11 @@
+https://discord.js.org/#/
+
+https://discord.js.org/#/docs/main/stable/general/welcome
+
+https://stackoverflow.com/questions/61826256/delete-all-channels-in-a-specific-category
+
+https://discord.com/developers/applications
+
+https://github.com/AnIdiotsGuide/discordjs-bot-guide/blob/master/understanding/roles.md
+
+https://github.com/CompSci-Discord-Bot/CompSci-Discord-Bot
