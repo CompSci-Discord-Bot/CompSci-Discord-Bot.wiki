@@ -9,3 +9,9 @@ https://discord.com/developers/applications
 https://github.com/AnIdiotsGuide/discordjs-bot-guide/blob/master/understanding/roles.md
 
 https://github.com/CompSci-Discord-Bot/CompSci-Discord-Bot
+
+https://discordjs.guide/miscellaneous/parsing-mention-arguments.html#how-discord-mentions-work
+
+https://discordjs.guide/additional-info/changes-in-v12.html#send
+
+https://stackoverflow.com/questions/59953968/discord-js-setparent-is-not-a-function-but-in-the-docs-it-shows-it-is
